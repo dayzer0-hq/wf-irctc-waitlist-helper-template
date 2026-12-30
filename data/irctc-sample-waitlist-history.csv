@@ -210,7 +210,7 @@ B208,12301,Howrah Rajdhani,HWH,NDLS,2026-11-14,3A,GN,GNWL,40,21,,TRAIN_CANCELLED
 B209,12301,Howrah Rajdhani,HWH,NDLS,2026-11-14,3A,GN,GNWL,40,4,,TRAIN_CANCELLED,
 B210,12301,Howrah Rajdhani,HWH,NDLS,2026-11-14,3A,GN,GNWL,36,23,,TRAIN_CANCELLED,
 B002,12723,Telangana Express,HYB,NDLS,2026-10-03,2A,GN,GNWL,69,11,4,WL,
-B211,12627,Karnataka Express,SBC,NDLS,2026-10-20,SL,GN,GNWL,30,12,3,WL,"chart ke baad bhi WL 3 raha, ticket apne aap cancel ho gaya"
+B211,12627,Karnataka Express,SBC,NDLS,2026-10-20,SL,GN,GNWL,30,12,3,WL,"after charting it was still WL 3, the ticket was automatically cancelled"
 B212,12627,Karnataka Express,SBC,NDLS,2026-12-03,3A,GN,GNWL,23,21,,,
 B213,12627,Karnataka Express,SBC,NDLS,2026-12-04,SL,GN,GNWL,39,33,,,
 B214,12723,Telangana Express,HYB,NDLS,2026-12-05,3A,GN,GNWL,16,28,,,
